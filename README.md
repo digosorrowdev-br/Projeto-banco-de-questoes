@@ -19,7 +19,10 @@ cd bancoquestoes
 
 # 2. Crie e ative o ambiente virtual
 python -m venv venv
-venv\Scripts\Activate.ps1  # Windows PowerShell
+venv\Scripts\Activate.ps1   # Windows PowerShell
+
+python3 -m venv venv
+source venv/bin/activate    # Linux Terminal
 
 # 3. Instale as dependências
 pip install -r requirements.txt
